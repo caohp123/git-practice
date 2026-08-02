@@ -10,3 +10,8 @@
 
 - `git commit` 创建本地提交
 - `git push` 将本地提交上传到 GitHub
+
+## 分支
+
+- 分支可以隔离不同功能的开发
+- 功能完成后可以通过 Pull Request 合并到 main
